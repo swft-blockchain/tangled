@@ -1,8 +1,8 @@
-# Router Protocol's Tangled SDK 🪢
+# SWFT Blockchain's Tangled SDK 🪢
 
 ## 1. @tangled/react 🪢 ⚛️
 
-React wrappers, hooks, components, and utilities for Router Protocol's Tangled SDK.
+React wrappers, hooks, components, and utilities for SWFT Blockchain's Tangled SDK.
 Enable crosschain interactions with your DApp with the Tangled SDK. Compatbile with Next.js 13 and React 18.
 
 Built with @shadcn/ui and tailwind so you can paint it your way :D
